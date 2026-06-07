@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Three Rock Rovers Hockey Club</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    .lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9999;align-items:center;justify-content:center;}
+    .lightbox.open{display:flex;}
+    .lightbox img{max-width:90vw;max-height:88vh;border-radius:8px;object-fit:contain;}
+    .lightbox-close{position:absolute;top:20px;right:28px;color:#fff;font-size:2.5rem;cursor:pointer;line-height:1;}
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="hero hero--short">
+  <div class="hero-bg" style="background-image:url('images/Match day crowd and pitch.png');"></div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-eyebrow">Photos &amp; Memories</span>
+      <h1>Gallery</h1>
+      <p>Match highlights, team photos, facilities, and club moments — captured at Grange Road and beyond.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Grounds &amp; Facilities</span>
+      <h2>Our Home</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/HERO - Golden hour pitch and clubhouse.png" alt="Golden hour pitch and clubhouse"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse exterior sign.jpeg" alt="Clubhouse exterior"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Pitch and clubhouse - clear morning.jpeg" alt="Clear morning view"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/New pitch - mountain view.jpg" alt="Pitch with mountain view"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/HERO - Pitch at night (LED lights).webp" alt="LED floodlit pitch at night"></div>
+    </div>
+
+    <div class="section-header reveal" style="margin-top:64px;">
+      <span class="section-tag">Match Day</span>
+      <h2>The Action</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Action shot - men's match.webp" alt="Men's match action"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Action shot - men's match 2.webp" alt="Men's match action 2"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Match action 3.webp" alt="Ladies match action"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - kit celebration.webp" alt="Men's kit celebration"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - kit player shot.png" alt="Player in action"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - goal celebration.png" alt="Goal celebration"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - night shot.png" alt="Night match action"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - player hitting ball.png" alt="Player hitting ball"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Mens action - ryder celly.webp" alt="Match day celebration"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Men's team - Cup winners.webp" alt="Men's Cup winners"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Mens indoor - cup winners.png" alt="Indoor cup winners"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Juniors - players in kit.png" alt="Junior players in kit"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Rockets - Irish international player visit.jpeg" alt="Rockets with Irish international"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Rockets team - OMAC kit.png" alt="Rockets team in OMAC kit"></div>
+    </div>
+
+    <div class="section-header reveal" style="margin-top:64px;">
+      <span class="section-tag">Club Life</span>
+      <h2>Our Community</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Match day crowd and pitch.png" alt="Match day crowd"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Pitch opening - Minister and youth players.webp" alt="Pitch opening ceremony"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Pitch opening - group at pitch.jpeg" alt="Pitch opening group"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Pitch opening - members celebrating.jpeg" alt="Pitch opening celebrations"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Members at pitch opening.jpeg" alt="Members at pitch opening"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Members balcony pitch opening.jpeg" alt="Members on balcony at pitch opening"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Atmospheric twilight pitch shot.webp" alt="Atmospheric twilight"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Clubhouse from pitch - winter blue sky.jpeg" alt="Clubhouse from pitch"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Clubhouse from pitch - golden hour.jpeg" alt="Clubhouse golden hour"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse from pitch - blue sky.jpeg" alt="Clubhouse from pitch blue sky"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse from pitch - evening light.jpeg" alt="Clubhouse in evening light"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse in snow.jpg" alt="Clubhouse in snow"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Grounds in snow.jpg" alt="Grounds in snow"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse interior - Christmas setup.jpeg" alt="Clubhouse Christmas setup"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse function room - balloons.png" alt="Clubhouse function room"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Members clubhouse celebration.jpeg" alt="Members celebrating in clubhouse"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse celebration - full room.jpeg" alt="Full room celebration"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Members at bar.jpeg" alt="Members at the bar"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Clubhouse social evening.jpeg" alt="Clubhouse social evening"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Club members - inside clubhouse.jpeg" alt="Club members in clubhouse"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Members chatting - clubhouse.jpeg" alt="Members chatting"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Pitch sprinklers blue sky.jpeg" alt="Pitch with sprinklers"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Club aerial view.webp" alt="Aerial view of the club"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Kitchen staff.jpeg" alt="Clubhouse kitchen team"></div>
+    </div>
+
+    <div class="section-header reveal" style="margin-top:64px;">
+      <span class="section-tag">Sustainability</span>
+      <h2>Playing for the Future</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Herb garden.jpg" alt="Herb garden"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Bike park.jpeg" alt="Bike park"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/New showers (water saving).jpeg" alt="Water saving showers"></div>
+      <div class="gallery-item wide" onclick="openLightbox(this)"><img src="images/Volunteers - planting woodland.jpg" alt="Volunteers planting woodland"></div>
+      <div class="gallery-item" onclick="openLightbox(this)"><img src="images/Pitch handover - project completion.jpeg" alt="Pitch handover ceremony"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--blue-dark); text-align:center;">
+  <div class="container reveal">
+    <h2 style="color:var(--white); margin-bottom:12px;">Inspired by What You See?</h2>
+    <p style="color:rgba(255,255,255,0.75); max-width:500px; margin:0 auto 28px;">Join Three Rock Rovers and be part of our thriving community — all ages and abilities welcome.</p>
+    <a href="join.html" class="btn btn--primary">Join the Club &rarr;</a>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/main.js"></script>
+<script>
+  function openLightbox(el) {
+    const img = el.querySelector('img');
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-img').alt = img.alt;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) closeLightbox();
+  });
+</script>
+</body>
+</html>
+
